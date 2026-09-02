@@ -1,0 +1,26 @@
+ros-jazzy-olive-interfaces (0.1.1-1noble) noble; urgency=high
+
+  * Merge pull request #2 <https://github.com/olive-robotics/olive-ros2-interfaces/issues/2> from olive-robotics/humble
+    Add Readme and prepare release 0.1.0
+  * Merge pull request #1 <https://github.com/olive-robotics/olive-ros2-interfaces/issues/1> from olive-robotics/humble
+    add waypoint server services
+  * Contributors: Farmergurke
+
+ -- Samuel Hafner <samuel@olive-robotics.com>  Tue, 01 Sep 2026 22:00:00 -0000
+
+ros-jazzy-olive-interfaces (0.1.0-1noble) noble; urgency=high
+
+  * Prepare release 0.1.0
+  * change image size
+  * change image
+  * change readme
+  * add description
+  * change readme
+  * add olive logo
+  * add waypoint server services
+  * Initial commit
+  * Contributors: Farmergurke, Samuel Hafner
+
+ -- Samuel Hafner <samuel@olive-robotics.com>  Mon, 08 Dec 2025 23:00:00 -0000
+
+
